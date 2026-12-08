@@ -24,3 +24,4 @@ jobs:
           name: AirX-unsigned-ipa
           path: AirX-unsigned.ipa
           if-no-files-found: error
+# trigger scan
